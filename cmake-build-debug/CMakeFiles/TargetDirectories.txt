@@ -1,0 +1,3 @@
+D:/Rafitauni4/Estructuras Data/civilizacionFINAL/civilizacion/cmake-build-debug/CMakeFiles/ListaDinamica1.dir
+D:/Rafitauni4/Estructuras Data/civilizacionFINAL/civilizacion/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Rafitauni4/Estructuras Data/civilizacionFINAL/civilizacion/cmake-build-debug/CMakeFiles/rebuild_cache.dir

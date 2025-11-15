@@ -1,0 +1,41 @@
+# sample_run_1.txt — Secuencia de entrada para probar el menú principal y el submenú
+# (Pega esto en la consola conforme te lo pida, o redirígelo con:  app < sample_run_1.txt)
+#
+# Flujo:
+#   8) Resumen
+#   9) Buscar civilizacion "Azatlan"
+#     Submenu:
+#       7) Mostrar aldeanos (tabla)
+#       1) Agregar aldeano al INICIO (+100)
+#           Nombre: "Nayeli", Edad: 23, Genero: F, Salud: 85
+#       2) Agregar aldeano al FINAL (+100)
+#           Nombre: "Tonatiuh", Edad: 30, Genero: M, Salud: 92
+#       7) Mostrar aldeanos (tabla)
+#       3) Eliminar PRIMER aldeano
+#       4) Eliminar ULTIMO aldeano
+#       7) Mostrar aldeanos (tabla)
+#       0) Volver
+#   8) Resumen
+#   0) Salir
+
+8
+9
+Azatlan
+7
+1
+Nayeli
+23
+F
+85
+2
+Tonatiuh
+30
+M
+92
+7
+3
+4
+7
+0
+8
+0

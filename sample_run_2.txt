@@ -1,0 +1,19 @@
+# sample_run_2.txt — Alta/Baja/Insertar civilizaciones + búsqueda inexistente
+# Flujo:
+#   8) Resumen (ver precarga)
+#   3) Insertar nueva civilizacion en posicion 1
+#   8) Resumen
+#   9) Buscar civilizacion "NoExiste" (debería decir no encontrada)
+#   0) Salir
+
+8
+3
+NuevaCiudad
+100
+200
+0
+1
+8
+9
+NoExiste
+0
